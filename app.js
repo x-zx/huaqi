@@ -349,8 +349,8 @@ function edit(day,focus) {
     ${planning()?cycleInputs:''}${daily}
     ${pregnant()?movements:extra('胎动观察',movements,['moves'])}
     ${mealEditor(entry,day,focus)}
-    <label>备注<textarea rows="2" name="note" maxlength="2000" placeholder="测量时间、其他读数或想问医生的问题">${esc(entry.note||'')}</textarea></label>
     ${planning()?'':extra('经期和备孕记录',cycleInputs,cycleFields.slice(0,3).concat('intimacy'))}
+    <label>备注<textarea rows="2" name="note" maxlength="2000" placeholder="测量时间、其他读数或想问医生的问题">${esc(entry.note||'')}</textarea></label>
     ${footer(state.days[day]?'当天记录':'')}</form>`);
   const form = $('#entry');
   const tip = $('#meal-tip');
